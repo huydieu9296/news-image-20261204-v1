@@ -44,6 +44,29 @@ Run it locally:
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
+## How it works
+
+The picture is painted once, from the day's verified stories: the lead image
+and the four smaller panels are laid out as a broadsheet front page, then
+exported as a single 1024×1024 PNG. Nothing in the picture is generated at
+run time — `main.ts` only copies the finished file and checks it against the
+gate limits, so the output is the same on every machine.
+
+The five stories were picked for the morning of 4 December 2026: the Hormuz
+mine claims dominate because they moved Brent and shipping on the same day,
+while the Kim visit, the Indian delimitation vote, the Epstein bill and the
+resumed refinery strikes fill out the rest of the page. The ticker strip
+carries the two fastest-moving wires of the morning.
+
+## Sources
+
+Each story was checked against at least one wire or liveblog on the morning
+of 4 December 2026 (VN): the Hormuz claims and the Saudi intercept against
+Al Jazeera's liveblog and Gulf News; the 163-vessel figure against CENTCOM;
+the Ukraine toll against Reuters; the refinery strikes against Euromaidan;
+the Epstein bill's ten-day clock against CNN. Brent is the morning quote,
+about $92.94.
+
 ## License
 
 MIT — see `LICENSE`.
